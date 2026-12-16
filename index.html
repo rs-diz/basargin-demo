@@ -98,7 +98,7 @@ section.block{padding:88px 0}
 .cat small{color:var(--ink-soft);font-size:14px}
 .cat.main{grid-column:span 2;grid-row:span 2;background:var(--ink);color:var(--white)}
 .cat.main:hover{background:#22323F}
-.cat.main b{font-family:Unbounded,sans-serif;font-size:28px;font-weight:600}
+.cat.main{min-width:0;container-type:inline-size}.cat.main b{font-family:Unbounded,sans-serif;font-size:clamp(14px,6.1cqi,28px);font-weight:600;overflow-wrap:anywhere}
 .cat.main small{color:#B7C6D2;font-size:16px}
 .cat.air{grid-column:span 2;background:var(--cold);color:var(--white)}
 .cat.air:hover{background:#285F85}
@@ -139,9 +139,6 @@ section.block{padding:88px 0}
 .partners{margin-top:40px;color:var(--ink-soft);font-size:15px}
 .partners b{color:var(--ink);font-weight:600}
 
-/* guide */
-.guide{border-top:8px solid var(--heat)}
-.guide-intro{max-width:40em;color:var(--ink-soft);margin-top:-18px;margin-bottom:44px}
 .g-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
 .g-title{font-family:Unbounded,sans-serif;font-size:19px;font-weight:600;margin-bottom:18px}
 .swatches{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
@@ -339,49 +336,6 @@ footer{padding:40px 0 56px;color:var(--ink-soft);font-size:14px;border-top:1px s
     </div>
   </section>
 
-  <section class="block guide" id="guide">
-    <div class="wrap">
-      <div class="head"><h2>Инструкция по дизайну</h2></div>
-      <p class="guide-intro">Короткие правила, чтобы новые страницы и баннеры выглядели как одна система. Полная версия - отдельный PDF с примерами.</p>
-
-      <div class="g-grid">
-        <div>
-          <p class="g-title">Цвета</p>
-          <div class="swatches">
-            <div class="sw"><i style="background:#E8711A"></i><div><b>Тепло #E8711A</b><span>только кнопки и действия</span></div></div>
-            <div class="sw"><i style="background:#2F6F9A"></i><div><b>Холод #2F6F9A</b><span>цифры, расчёты, метки</span></div></div>
-            <div class="sw"><i style="background:#16222E"></i><div><b>Графит #16222E</b><span>текст и тёмные блоки</span></div></div>
-            <div class="sw"><i style="background:#EAF1F5"></i><div><b>Лёд #EAF1F5</b><span>фон блоков и карточек</span></div></div>
-            <div class="sw"><i style="background:#FFFFFF"></i><div><b>Белый</b><span>основной фон</span></div></div>
-            <div class="sw"><i style="background:#4A5866"></i><div><b>Серый #4A5866</b><span>пояснения</span></div></div>
-          </div>
-
-          <p class="g-title" style="margin-top:44px">Кнопки</p>
-          <div class="btn-demo">
-            <a href="#" class="btn btn-heat">Главное действие</a>
-            <a href="#" class="btn btn-line">Второе действие</a>
-          </div>
-          <p style="font-size:15px;color:var(--ink-soft);margin-top:12px">На одном экране - одна оранжевая кнопка. Высота 52 px, скругление 8 px.</p>
-        </div>
-
-        <div>
-          <p class="g-title">Шрифты</p>
-          <div class="type-row"><small>Заголовок H1</small><span class="display" style="font-size:34px">Unbounded 600</span></div>
-          <div class="type-row"><small>Заголовок H2</small><span class="display" style="font-size:26px">Unbounded 600</span></div>
-          <div class="type-row"><small>Текст</small><span>Onest 400, 17 px, межстрочный 1.55</span></div>
-          <div class="type-row"><small>Пояснения</small><span style="font-size:15px;color:var(--ink-soft)">Onest 400, 15 px, серый</span></div>
-
-          <p class="g-title" style="margin-top:44px">Правила</p>
-          <ul class="rules">
-            <li><b>Оранжевый = действие</b>Не красим им заголовки, фон и декор, иначе кнопки теряются.</li>
-            <li><b>Цифры мощности - синим и крупно</b>kBTU и м³/ч - главное, что ищет покупатель.</li>
-            <li class="no"><b>Нельзя: «Нет фото» в карточке</b>Если фото нет, ставим единую заглушку-иллюстрацию.</li>
-            <li class="no"><b>Нельзя: больше двух шрифтов</b>Только Unbounded и Onest, без жирного курсива.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
 </main>
 
 <footer>
